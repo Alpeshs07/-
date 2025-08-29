@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>टाइपिंग सीखो</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>टाइपिंग प्रैक्टिस वेबसाइट</h1>
+    <p>जल्दी और सही टाइपिंग सीखें 🚀</p>
+  </header>
+
+  <main>
+    <section class="typing-box">
+      <h2>आज का अभ्यास</h2>
+      <label for="username">अपना नाम दर्ज करें:</label>
+      <input type="text" id="username" placeholder="आपका नाम..." />
+      
+      <p id="text-display"></p>
+      <textarea id="text-input" placeholder="यहाँ टाइप करें..."></textarea>
+      
+      <div class="stats">
+        <p>⏱ समय: <span id="timer">0</span> सेकंड</p>
+        <p>⚡ स्पीड: <span id="speed">0</span> WPM</p>
+        <p>✅ सटीकता: <span id="accuracy">0</span>%</p>
+      </div>
+      
+      <button id="restart-btn">फिर से शुरू करें</button>
+    </section>
+
+    <!-- लीडरबोर्ड -->
+    <section class="leaderboard">
+      <h2>📊 लीडरबोर्ड</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>क्रम</th>
+            <th>नाम</th>
+            <th>स्पीड (WPM)</th>
+            <th>सटीकता (%)</th>
+            <th>समय (सेकंड)</th>
+          </tr>
+        </thead>
+        <tbody id="leaderboard-body">
+          <!-- JS से डेटा आएगा -->
+        </tbody>
+      </table>
+      <button id="clear-btn">लीडरबोर्ड साफ़ करें</button>
+    </section>
+
+    <!-- कीबोर्ड इमेज -->
+    <section class="keyboard">
+      <h2>कीबोर्ड देखें और प्रैक्टिस करें</h2>
+      <img src="https://i.ibb.co/VxxWszV/keyboard.png" alt="Typing Keyboard" />
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 टाइपिंग सीखो | बनाया गया आपके अभ्यास के लिए ❤️</p>
+  </footer>
+  
+</body>
+</html>
